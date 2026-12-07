@@ -1,0 +1,23 @@
+{
+  "cliente": "Ana Souza",
+  "mesa": 7,
+  "itens": [
+    {
+      "nome": "Café espresso",
+      "quantidade": 2,
+      "preco_unitario": 6.5
+    },
+    {
+      "nome": "Pão de queijo",
+      "quantidade": 3,
+      "preco_unitario": 4.0
+    },
+    {
+      "nome": "Suco de laranja",
+      "quantidade": 1,
+      "preco_unitario": 9.9
+    }
+  ],
+  "observacao": "Sem açúcar no café",
+  "status": "aberto"
+}
